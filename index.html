@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Demo</title>
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand" href="#">Bootstrap Demo</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container-fluid py-5">
+      <div class="container">
+        <!-- Hero Section -->
+        <section id="home" class="text-center mb-5">
+          <h1 class="display-4 mb-4">Welcome to Demo</h1>
+          <p class="lead">
+            Complete registration form with Bootstrap components
+          </p>
+        </section>
+
+        <!-- Part 1: Registration Form -->
+        <section class="mb-5">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                  <h3 class="card-title mb-0">User Registration</h3>
+                </div>
+                <div class="card-body">
+                  <form class="needs-validation" novalidate>
+                    <!-- First Name and Last Name Row -->
+                    <div class="row mb-3">
+                      <div class="col-md-6">
+                        <label for="firstName" class="form-label"
+                          >First Name</label
+                        >
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="firstName"
+                          required
+                        />
+                        <div class="valid-feedback">Looks good!</div>
+                        <div class="invalid-feedback">
+                          Please provide a valid first name.
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="lastName" class="form-label"
+                          >Last Name</label
+                        >
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="lastName"
+                          required
+                        />
+                        <div class="valid-feedback">Looks good!</div>
+                        <div class="invalid-feedback">
+                          Please provide a valid last name.
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Email Field -->
+                    <div class="mb-3">
+                      <label for="email" class="form-label"
+                        >Email Address</label
+                      >
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="email"
+                        required
+                      />
+                      <div class="valid-feedback">Looks good!</div>
+                      <div class="invalid-feedback">
+                        Please provide a valid email address.
+                      </div>
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="mb-3">
+                      <label for="password" class="form-label">Password</label>
+                      <input
+                        type="password"
+                        class="form-control"
+                        id="password"
+                        required
+                        minlength="6"
+                      />
+                      <div class="valid-feedback">Looks good!</div>
+                      <div class="invalid-feedback">
+                        Please provide a password with at least 6 characters.
+                      </div>
+                    </div>
+
+                    <!-- Terms and Conditions Checkbox -->
+                    <div class="mb-3 form-check">
+                      <input
+                        type="checkbox"
+                        class="form-check-input"
+                        id="agreeTerms"
+                        required
+                      />
+                      <label class="form-check-label" for="agreeTerms">
+                        I agree to the
+                        <a href="#" class="text-decoration-none"
+                          >Terms and Conditions</a
+                        >
+                      </label>
+                      <div class="invalid-feedback">
+                        You must agree before submitting.
+                      </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="d-grid">
+                      <button class="btn btn-success btn-lg" type="submit">
+                        Register Now
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Part 2: Data Table -->
+        <section class="mb-5">
+          <h2 class="text-center mb-4">Registered Users</h2>
+          <div class="table-responsive">
+            <table class="table table-striped table-hover">
+              <thead class="table-dark">
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">First Name</th>
+                  <th scope="col">Last Name</th>
+                  <th scope="col">Email</th>
+                  <th scope="col">Registration Date</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>John</td>
+                  <td>Doe</td>
+                  <td>john.doe@example.com</td>
+                  <td>2024-01-15</td>
+                  <td><span class="badge bg-success">Active</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Jane</td>
+                  <td>Smith</td>
+                  <td>jane.smith@example.com</td>
+                  <td>2024-01-16</td>
+                  <td><span class="badge bg-success">Active</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td>Mike</td>
+                  <td>Johnson</td>
+                  <td>mike.johnson@example.com</td>
+                  <td>2024-01-17</td>
+                  <td><span class="badge bg-warning">Pending</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">4</th>
+                  <td>Sarah</td>
+                  <td>Williams</td>
+                  <td>sarah.williams@example.com</td>
+                  <td>2024-01-18</td>
+                  <td><span class="badge bg-success">Active</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">5</th>
+                  <td>David</td>
+                  <td>Brown</td>
+                  <td>david.brown@example.com</td>
+                  <td>2024-01-19</td>
+                  <td><span class="badge bg-danger">Inactive</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Part 3: Image Section -->
+        <section class="mb-5">
+          <h2 class="text-center mb-4">Image Gallery</h2>
+
+          <!-- Responsive Main Image -->
+          <div class="container-fluid px-0 mb-4">
+            <img
+              src="https://picsum.photos/1200/400?random=1"
+              alt="Main Banner"
+              class="img-fluid w-100"
+            />
+          </div>
+
+          <!-- Circular Image and Buttons -->
+          <div class="row justify-content-center align-items-center">
+            <div class="col-md-4 text-center mb-3">
+              <img
+                src="https://picsum.photos/200/200?random=2"
+                alt="Profile"
+                class="rounded-circle img-fluid mb-3"
+                width="200"
+                height="200"
+              />
+              <h4>Featured Image</h4>
+            </div>
+
+            <!-- Button Section -->
+            <div class="col-md-8">
+              <div class="text-center">
+                <h4 class="mb-3">Interactive Buttons</h4>
+                <!-- Button visible on all screen sizes -->
+                <button type="button" class="btn btn-primary btn-lg me-3 mb-2">
+                  <i class="bi bi-star"></i> Always Visible
+                </button>
+
+                <!-- Button hidden on small screens -->
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary btn-lg d-none d-md-block d-md-inline-block mb-2"
+                >
+                  <i class="bi bi-eye"></i> Hidden on Small Screens
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="mb-5">
+          <div class="row">
+            <div class="col-lg-6">
+              <h2>About This Project</h2>
+              <p class="lead">
+                This is a comprehensive Bootstrap demonstration showcasing
+                various components and utilities.
+              </p>
+              <ul class="list-unstyled">
+                <li>✅ Responsive Navigation Bar</li>
+                <li>✅ Bootstrap Form Components</li>
+                <li>✅ Data Tables with Styling</li>
+                <li>✅ Responsive Images</li>
+                <li>✅ Utility Classes</li>
+                <li>✅ Grid Layout System</li>
+              </ul>
+            </div>
+            <div class="col-lg-6">
+              <img
+                src="https://picsum.photos/500/300?random=3"
+                alt="About Image"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="mb-5">
+          <h2 class="text-center mb-4">Contact Information</h2>
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="card">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Get in Touch</h5>
+                  <p class="card-text">
+                    Feel free to reach out if you have any questions about this
+                    Bootstrap demonstration.
+                  </p>
+                  <div class="row">
+                    <div class="col-md-4 mb-3">
+                      <div class="border rounded p-3">
+                        <h6>Email</h6>
+                        <p class="text-muted">demo@example.com</p>
+                      </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                      <div class="border rounded p-3">
+                        <h6>Phone</h6>
+                        <p class="text-muted">+1 (555) 123-4567</p>
+                      </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                      <div class="border rounded p-3">
+                        <h6>Address</h6>
+                        <p class="text-muted">
+                          P.Sherman, 42 Wallaby Way, Sydney
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <p>&copy; 2024 Bootstrap Demo. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <p>Built with Bootstrap 5.3.2</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS CDN -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Custom JavaScript for Form Validation -->
+    <script>
+      // Bootstrap form validation
+      (function () {
+        "use strict";
+        window.addEventListener(
+          "load",
+          function () {
+            var forms = document.getElementsByClassName("needs-validation");
+            var validation = Array.prototype.filter.call(
+              forms,
+              function (form) {
+                form.addEventListener(
+                  "submit",
+                  function (event) {
+                    if (form.checkValidity() === false) {
+                      event.preventDefault();
+                      event.stopPropagation();
+                    } else {
+                      event.preventDefault();
+                      alert("Registration successful! (This is a demo)");
+                    }
+                    form.classList.add("was-validated");
+                  },
+                  false
+                );
+              }
+            );
+          },
+          false
+        );
+      })();
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

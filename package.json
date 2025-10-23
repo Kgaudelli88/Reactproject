@@ -1,0 +1,28 @@
+{
+  "name": "bootstrap-registration-page",
+  "version": "1.0.0",
+  "description": "A Bootstrap registration page demo with forms, tables, and responsive components",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server .",
+    "dev": "npx live-server . --port=3000",
+    "build": "echo 'No build process needed for static HTML'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "bootstrap",
+    "html",
+    "css",
+    "responsive",
+    "form",
+    "registration"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.2"
+  }
+}
